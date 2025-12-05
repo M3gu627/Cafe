@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIGBREW - Premium Coffee Experience</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <div class="video-container">
+        <video id="scrollVideo" muted playsinline autoplay>
+            <source src="bg.mp4" type="video/mp4">
+        </video>
+    </div>
+    <div class="video-overlay"></div>
+    <div class="grain-overlay"></div>
+
+    <nav>
+        <div class="logo">
+            <span class="logo-icon">☕</span> 
+            <span class="logo-text">BIGBREW</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#features">Experience</a></li>
+            <li><a href="#products">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <!-- Reserve a Spot button will scroll to #contact -->
+        <button class="nav-cta" data-target="#contact">Reserve a Spot</button>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">PREMIUM COFFEE EXPERIENCE</span>
+            <h1>
+                Discover the <span class="hero-highlight">World of BIGBREW</span>
+            </h1>
+            <p class="hero-subtitle">
+                Where every bean tells a story. Scroll down to experience our unique, interactive cafe.
+            </p>
+            <div class="hero-buttons">
+                <!-- Explore The Menu button will scroll to #products -->
+                <button class="cta-button primary" data-target="#products">Explore The Menu</button>
+                <!-- Read Our Story button will scroll to #about -->
+                <button class="cta-button secondary" data-target="#about">Read Our Story</button>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-arrow">↓</div>
+                <span>Scroll to Begin</span>
+            </div>
+        </div>
+    </section>
+
+    <div class="content">
+        <section class="section section-brown" id="about">
+            <div class="brown-container">
+                <h2>Our Story: The BIGBREW Philosophy</h2>
+                <p>
+                    Established by Martin Gaspar, BIGBREW is more than just a cafe—it's a commitment to the craft. We meticulously source
+                    single-origin beans and apply artisanal roasting techniques to deliver an unparalleled coffee experience. This site utilizes
+                    custom scroll-driven video logic to immerse you in our atmosphere as you move down the page.
+                </p>
+                </div>
+        </section>
+
+        <section class="section" id="features">
+            <div class="white-container">
+                <h2>The BIGBREW Difference</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <h3>World-Class Beans</h3>
+                        <p>We source 100% Arabica beans from high-altitude farms across three continents.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Timeless Comfort</h3>
+                        <p>Our atmosphere blends modern design with a cozy, inviting, and quiet ambiance.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Artisanal Craft</h3>
+                        <p>Every beverage is prepared by highly-trained baristas who are true masters of their craft.</p>
+                    </div>
+                    <div class="feature-card">
+                        <h3>Quick Service</h3>
+                        <p>You don't even need to raise a finger to order your choice of coffee.</p>
+                    </div>
+                </div>
+                
+        
+        </section>
+
+        <section class="section section-brown" id="products">
+            <div class="brown-container">
+                <h2>Featured Products</h2>
+                <p>Explore our selection of signature coffees, premium teas, and freshly baked pastries. There's a perfect pairing for every moment.</p>
+                <div class="products-grid">
+                    <div class="product-item">
+                        <img src="spanish.jpg" alt="BIGBREW Signature Spanish Latte">
+                        <h3>BIGBREW Signature Spanish Latte</h3>
+                        <p>Rich, dark, and complex.</p>
+                    </div>
+                    <div class="product-item">
+                        <img src="caramel.jpg" alt="Gold Standard Caramel Machiato">
+                        <h3>Gold Standard Caramel Machiato</h3>
+                        <p>Perfectly balanced Perfectly Caramelized</p>
+                    </div>
+                    <div class="product-item">
+                        <img src="java.jpg" alt="Classic Java Chips">
+                        <h3>Classic Java Chips</h3>
+                        <p>Certified classic, always in the checklist</p>
+                    </div>
+                    <div class="product-item">
+                        <img src="cookies.jpg" alt="Crunch Fiesta Cookies & Cream">
+                        <h3>Crunch Fiesta Cookies & Cream</h3>
+                        <p>A combination that never dissapoints</p>
+                    </div>
+                    <div class="product-item">
+                        <img src="matcha.jpg" alt="Green Frappe Matcha">
+                        <h3>Green Frappe Matcha</h3>
+                        <p>A soothing, organic blend of fine matcha and sencha. $4.50</p>
+                    </div>
+                    <div class="product-item">
+                        <img src="mocha.jpg" alt="Comfort Mocha">
+                        <h3>Comfort Mocha</h3>
+                        <p>Affordable and Tasty</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="contact">
+            <div class="white-container">
+                <h2>Connect With Us</h2>
+                <p>For large orders, feedback, or media inquiries, please use the form below. We aim to respond within 24 hours.</p>
+                <form id="contact-form" class="section-form">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <textarea id="message" placeholder="Your Detailed Message" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 BIGBREW. Elevating your coffee moment.</p>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+    <script>
+        // Initialize EmailJS with your public key (replace 'YOUR_PUBLIC_KEY' with your actual key from emailjs.com)
+        emailjs.init('YOUR_PUBLIC_KEY');
+
+        // Function to handle smooth scrolling
+        function smoothScrollTo(selector) {
+            const target = document.querySelector(selector);
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        }
+
+        // --- Event Listeners for Buttons ---
+        
+        // 1. CTA Buttons (Hero and Nav)
+        document.querySelectorAll('button[data-target]').forEach(button => {
+            button.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetSelector = this.getAttribute('data-target');
+                smoothScrollTo(targetSelector);
+            });
+        });
+
+        // 2. Contact form submission (This form uses the same logic)
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            // Replace 'YOUR_SERVICE_ID' and 'YOUR_TEMPLATE_ID' with your actual values from emailjs.com
+            emailjs.sendForm('YOUR_SERVICE_ID', 'YOUR_TEMPLATE_ID', this)
+                .then(() => {
+                    // Using a simple message box instead of alert()
+                    const container = document.getElementById('contact');
+                    const messageBox = document.createElement('div');
+                    messageBox.className = 'message-box success';
+                    messageBox.textContent = 'Message sent successfully!';
+                    container.prepend(messageBox);
+                    setTimeout(() => messageBox.remove(), 3000);
+                }, (error) => {
+                    const container = document.getElementById('contact');
+                    const messageBox = document.createElement('div');
+                    messageBox.className = 'message-box error';
+                    messageBox.textContent = 'Failed to send message. Please try again.';
+                    container.prepend(messageBox);
+                    setTimeout(() => messageBox.remove(), 3000);
+                    console.error('EmailJS error:', error);
+                });
+        });
+
+        // --- Scroll and Video Logic ---
+
+        const video = document.getElementById('scrollVideo');
+        let videoDuration = 0;
+
+        // Force video to load and get its duration
+        video.load();
+
+        // When video metadata is loaded
+        video.addEventListener('loadedmetadata', function() {
+            videoDuration = video.duration;
+        });
+
+        // Scroll event handler - controls video playback
+        window.addEventListener('scroll', function() {
+            if (videoDuration > 0) {
+                // Calculate scrollable height. If content is too short, the range is small.
+                const scrollHeight = document.documentElement.scrollHeight - window.innerHeight;
+                const scrollPosition = window.scrollY;
+                const scrollPercentage = scrollPosition / scrollHeight;
+                
+                // Set video time based on scroll position
+                // Ensure time is capped between 0 and duration
+                const videoTime = Math.min(Math.max(0, scrollPercentage * videoDuration), videoDuration);
+                video.currentTime = videoTime;
+            }
+        });
+
+        // Prevent video from playing normally (still needed if you manually control playback)
+        video.addEventListener('play', function() {
+            video.pause();
+        });
+
+        // Smooth scrolling for nav links (existing functionality)
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                smoothScrollTo(this.getAttribute('href'));
+            });
+        });
+    </script>
+</body>
+</html>
